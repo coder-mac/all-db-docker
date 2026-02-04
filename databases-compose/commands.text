@@ -1,0 +1,5 @@
+docker-compose -f docker-compose-sqlserver.yaml -p databases up -d
+docker-compose -f docker-compose-postgres.yaml -p databases up -d
+docker-compose -f docker-compose-redis.yaml -p databases up -d
+docker-compose -f docker-compose-mysql.yaml -p databases up -d
+docker-compose -f docker-compose-mongodb.yml -p databases up -d

@@ -1,0 +1,12 @@
+services:
+  mysql:
+    image: mysql:8
+    container_name: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: "mysql_root_pass"
+      MYSQL_USER: "mysql_user"
+      MYSQL_PASSWORD: "mysql_user_pass"
+      MYSQL_DATABASE: "mydb"
+    ports:
+      - "3306:3306"
+    restart: unless-stopped

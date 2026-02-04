@@ -1,0 +1,10 @@
+docker build -t mysql -f mysql/Dockerfile .
+docker run -d -p 3306:3306 --name mysql mysql
+docker build -t postgres -f postgres/Dockerfile .
+docker run -d -p 5432:5432 --name postgres postgres
+docker build -t redis -f redis/Dockerfile .
+docker run -d -p 6379:6379 --name redis redis
+docker build -t sqlserver -f sqlserver/Dockerfile .
+docker run -d -p 1433:1433 --name sqlserver sqlserver
+docker build -t mongodb -f mongodb/Dockerfile .
+docker run -d -p 27017:27017 --name mongodb -e MONGO_INITDB_ROOT_USERNAME=mongo_user -e MONGO_INITDB_ROOT_PASSWORD=mongo_pass mongodb
